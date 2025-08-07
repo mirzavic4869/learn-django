@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tambah Buku Baru</title>
+    <form method="post">
+      {% csrf_token %}
+      <label>Judul: </label><br />
+      <input type="text" name="title" /><br /><br />
+
+      <label>Penulis: </label><br />
+      <input type="text" name="author" /><br /><br />
+
+      <button type="submit">Tambah</button>
+    </form>
+  </head>
+  <body></body>
+</html>

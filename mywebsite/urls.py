@@ -17,10 +17,12 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 from blog.views import home as blog_home
-from library.views import home as library_home
+from library.views import home, add_book, book_list
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', blog_home),
-    path('library/', library_home)
+    path('library/', home),
+    path('library/add_book', add_book),
+    path('library/book_list', book_list)
 ]
