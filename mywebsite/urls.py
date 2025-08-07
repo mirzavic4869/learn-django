@@ -16,7 +16,11 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from blog.views import home as blog_home
+from library.views import home as library_home
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('', blog_home),
+    path('library/', library_home)
 ]
